@@ -8,7 +8,8 @@ A network discovery, documentation and visualization application. Network-facing
 - Stage 1 added transport verification, session protection and preservation of the last successful topology.
 - Stage 1.1 added explicit guards for network reads and a curated publication process.
 - Stage 2 added versioned topology snapshots that retain isolated devices, inactive ports and discovery evidence.
+- Stage 3 introduced a hybrid workspace, interactive hardware panels, topology evidence and a snapshot overview on synthetic demonstration data.
 
 ## Roadmap
 
-Unify the topology model before modernizing the interface and diagnostic views. Performance work is measured on synthetic workloads. No production data or code is distributed in this showcase.
+Future work focuses on device diagnostics, topology layout and rendering performance. Benchmarks and screenshots use synthetic data. No production data or code is distributed in this showcase.
