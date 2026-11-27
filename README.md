@@ -9,7 +9,8 @@ A network discovery, documentation and visualization application. Network-facing
 - Stage 1.1 added explicit guards for network reads and a curated publication process.
 - Stage 2 added versioned topology snapshots that retain isolated devices, inactive ports and discovery evidence.
 - Stage 3 introduced a hybrid workspace, interactive hardware panels, topology evidence and a snapshot overview on synthetic demonstration data.
+- Stage 4 added a scoped, read-only single-device SNMP explorer with partial-result reporting and observed-neighbor evidence.
 
 ## Roadmap
 
-Future work focuses on device diagnostics, topology layout and rendering performance. Benchmarks and screenshots use synthetic data. No production data or code is distributed in this showcase.
+Future work focuses on topology layout and rendering performance. Benchmarks and screenshots use synthetic data. No production data or code is distributed in this showcase.
